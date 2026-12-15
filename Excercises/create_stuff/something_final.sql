@@ -1,0 +1,21 @@
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('1', '3', '2025-01-05', '1', '1');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('2', '1', '2025-01-18', '2', '2');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('3', '3', '2025-02-02', '3', '3');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('4', '2', '2025-02-15', '4', '4');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('5', '1', '2025-03-03', '5', '5');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('1', '1', '2025-03-21', '6', '1');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('2', '6', '2025-04-07', '1', '2');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('3', '4', '2025-04-19', '2', '3');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('4', '3', '2025-05-01', '3', '4');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('5', '3', '2025-05-14', '4', '5');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('1', '2', '2025-06-06', '5', '1');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('2', '2', '2025-06-22', '6', '2');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('3', '1', '2025-07-10', '1', '3');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('4', '2', '2025-07-28', '2', '4');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('5', '3', '2025-08-12', '3', '5');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('1', '2', '2025-08-30', '4', '1');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('2', '1', '2025-09-17', '5', '2');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('3', '3', '2025-10-05', '6', '3');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('4', '3', '2025-10-23', '1', '4');
+INSERT INTO `spsimcox_255`.`sales` (`tool_id`, `quantity`, `sale_date`, `sales_person_id`, `business_id`) VALUES ('5', '2', '2025-11-09', '2', '5');
+

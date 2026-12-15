@@ -1,0 +1,1 @@
+SELECT * FROM spsimcox_dwnld.downloads;
